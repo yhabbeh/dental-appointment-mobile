@@ -167,7 +167,7 @@ graph TD
 
 | Category | Technologies / Packages |
 | :--- | :--- |
-| **Framework & Language** | Flutter SDK `^3.41.1`, Dart SDK `>=3.3.0 <4.0.0` |
+| **Framework & Language** | Flutter SDK `^3.5.0`, Dart SDK `>=3.14.0 <4.0.0` |
 | **State Management** | `flutter_bloc` `^9.1.1`, `bloc` `^9.1.0`, `rxdart` `^0.28.0` |
 | **Local Database & Offline**| `drift` `^2.24.0`, `drift_flutter` `^0.2.3`, `sqlite3_flutter_libs` `^0.5.28` |
 | **Resilience & Networking** | `connectivity_plus`, `uuid` `^4.5.1`, `dio` `^5.9.0` |
@@ -281,8 +281,8 @@ firebase deploy --only functions:sendAdminBroadcastNotification
 ### Prerequisites
 
 Ensure your local development environment has the following installed:
-- **Flutter SDK**: `3.41.1` or higher (`flutter --version`)
-- **Dart SDK**: `3.3.0` or higher
+- **Flutter SDK**: `3.5.0` or higher (`flutter --version`)
+- **Dart SDK**: `3.14.0` or higher
 - **IDE**: Android Studio or VS Code with Flutter & Dart extensions
 - **iOS Development**: Xcode 15+ & CocoaPods (macOS only)
 - **Firebase CLI**: `npm install -g firebase-tools`
